@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import 'package:http/http.dart' as http;
 
 final tmpProvider = StateProvider.family(
@@ -16,4 +17,5 @@ final postFutureProviderFamily = FutureProvider.family((ref, int id) async {
   if (response.statusCode == 200) {
     return response.body;
   }
+  return null;
 });

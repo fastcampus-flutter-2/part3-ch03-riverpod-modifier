@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:ch03_fastcampus_riverpod_modifier/family/family_modifier.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -8,15 +6,15 @@ import 'package:http/http.dart' as http;
 String jsonUrl = "https://jsonplaceholder.typicode.com/posts";
 
 final postFutureProvider = FutureProvider.autoDispose<String?>((ref) async {
-
   ref.onDispose(() {
-    print("onDispose");
+    debugPrint("onDispose");
   });
 
-  final response = await http.get(Uri.parse("${jsonUrl}/1"));
+  final response = await http.get(Uri.parse("$jsonUrl/1"));
   if (response.statusCode == 200) {
     return response.body;
   }
+  return null;
 });
 
 void main() {
