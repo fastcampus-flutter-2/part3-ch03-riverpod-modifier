@@ -6,7 +6,7 @@ FastCampus Flutter 강의 Part 3 Chapter 03 - Riverpod Modifier (`autoDispose`, 
 
 - **Flutter**: `3.50.1`
 - **Dart**: `3.14.0` (`sdk: ^3.14.0`)
-- **주요 패키지**: `flutter_riverpod ^3.4.3`, `http ^1.6.0`
+- **주요 패키지**: `flutter_riverpod ^3.5.0`, `http ^1.6.0`
 
 ## 업데이트 내역
 
